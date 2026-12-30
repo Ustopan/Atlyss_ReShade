@@ -13,10 +13,10 @@ Compare the original ATLYSS graphics with ReShade enabled.
 
 | Before – ReShade OFF | After – ReShade ON |
 |:---:|:---:|
-| ![Before 01](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-01-before.jpg) | ![After 01](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-01-after.jpg) |
-| ![Before 02](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-02-before.jpg) | ![After 02](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-02-after.jpg) |
-| ![Before 03](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-03-before.jpg) | ![After 03](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-03-after.jpg) |
-| ![Before 04](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-04-before.jpg) | ![After 04](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-04-after.jpg) |
+| ![Before 01](https://github.com/Ustopan/Atlyss_ReShade/blob/main/screenshots/reshade-01-before.jpg?raw=true) | ![After 01](https://github.com/Ustopan/Atlyss_ReShade/blob/main/screenshots/reshade-01-after.jpg?raw=true) |
+| ![Before 02](https://github.com/Ustopan/Atlyss_ReShade/blob/main/screenshots/reshade-02-before.jpg?raw=true) | ![After 02](https://github.com/Ustopan/Atlyss_ReShade/blob/main/screenshots/reshade-02-after.jpg?raw=true) |
+| ![Before 03](https://github.com/Ustopan/Atlyss_ReShade/blob/main/screenshots/reshade-03-before.jpg?raw=true) | ![After 03](https://github.com/Ustopan/Atlyss_ReShade/blob/main/screenshots/reshade-03-after.jpg?raw=true) |
+| ![Before 04](https://github.com/Ustopan/Atlyss_ReShade/blob/main/screenshots/reshade-04-before.jpg?raw=true) | ![After 04](https://github.com/Ustopan/Atlyss_ReShade/blob/main/screenshots/reshade-04-after.jpg?raw=true) |
 
 
 ## Manual installation
