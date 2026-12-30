@@ -11,7 +11,7 @@ ReShade Atlyss is a visual preset by Somen for ATLYSS. It adjusts color and ligh
 
 Compare the original ATLYSS graphics with ReShade enabled.
 
-| Before – ReShade OFF | After – ReShade ON |
+| Before - ReShade OFF | After - ReShade ON |
 |:---:|:---:|
 | ![Before 01](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-01-before.png) | ![After 01](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-01-after.png) |
 | ![Before 02](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-02-before.png) | ![After 02](https://raw.githubusercontent.com/Ustopan/Atlyss_ReShade/main/screenshots/reshade-02-after.png) |
